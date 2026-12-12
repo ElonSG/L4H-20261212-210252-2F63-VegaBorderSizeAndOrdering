@@ -9,5 +9,35 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-210252-2F63-VegaBorderSizeAndOrdering",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "For a Vega blow-up of order $n$ with minimum degree greater than $n/3$, the total border size is at most $n/3$ plus the combined center size, and at most $n/3$ when $y$ is retained. The blue border exceeds the green by at least the total blue slack, and the two blue cycle classes are at least their green counterparts. The same comparisons hold for red when $r_0$ is retained.",
+          "title": "Border size and ordering in Vega blow-ups",
+          "value": "The color comparisons permit the ordered border-completion argument."
+        },
+        "zh": {
+          "statement": "有 $n$ 个顶点且最小度大于 $n/3$ 的 Vega 吹胀图，其边界总大小至多为 $n/3$ 加上两个中心类的大小，保留 $y$ 时至多为 $n/3$。蓝色边界比绿色边界大至少蓝色总余量，两个蓝色环类分别不小于对应的绿色环类。保留 $r_0$ 时红色也满足对应结论。",
+          "title": "Vega 吹胀图的边界大小与排序",
+          "value": "使Vega 吹胀图的边界大小与排序成为可独立核验的 Lean 命题。"
+        }
+      },
+      "source": {
+        "authors": [
+          "César Bispo",
+          "Walner Mendonça",
+          "Guilherme Oliveira Mota"
+        ],
+        "locator": "Section 4, pages 4 and 5, Proposition 4.2",
+        "path": "README.md",
+        "prior_credit": "César Bispo Walner Mendonça Guilherme Oliveira Mota give the stated result or question.",
+        "revision": "16bfbc273f7030de2fc14cca77438ef4aa1541b4",
+        "sha256": "bac09089362310abd4729695aa6638ae440bbaef574b52bf11fbbee710c720d5"
+      },
+      "state": "preparing",
+      "target_digest": "c3270c7bc34fdaf56c539cbae9f2c086a98278c80780f930b40f2371204e74a2"
+    }
+  }
 }
