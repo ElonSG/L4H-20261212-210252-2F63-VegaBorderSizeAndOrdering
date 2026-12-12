@@ -24,6 +24,30 @@
           "value": "使Vega 吹胀图的边界大小与排序成为可独立核验的 Lean 命题。"
         }
       },
+      "review": {
+        "boundary_cases": "The half size uses integer division, including odd orders and the smallest allowed base index.",
+        "correspondence": {
+          "conclusion": "For a Vega blow-up of order $n$ with minimum degree greater than $n/3$, the total border size is at most $n/3$ plus the combined center size, and at most $n/3$ when $y$ is retained. The blue border exceeds the green by at least the total blue slack, and the two blue cycle classes are at least their green counterparts. The same comparisons hold for red when $r_0$ is retained.",
+          "correspondence": "The Lean graph uses a finite vertex type and counts distinct edges in the induced graph. Base vertices and their deleted cases are represented directly.",
+          "definitions": "A sparse half has half of all vertices rounded down and at most one fiftieth of the square of the graph order in induced edges. Graphs are finite, simple and undirected. A Vega graph has index at least two and may omit the indicated apex, the first red border vertex, both, or neither. In a blow-up every retained part is nonempty.",
+          "hypotheses": "The displayed assumptions are quantified before the claimed bound, incidence invariant or existence statement.",
+          "reviewer": "site-review-lw64AzzOstpMFSe12Sz2Fu-Dqm0tn4f4Jk6NY2kA7ws",
+          "scope": "The color comparisons permit the ordered border-completion argument.",
+          "source_statement": "Read the quoted clause in Section 4, pages 4 and 5, Proposition 4.2 of the fixed edition."
+        },
+        "dependencies": "Mathlib finite simple graphs, finsets, finite cardinality, and rational arithmetic.",
+        "domains": "A sparse half has half of all vertices rounded down and at most one fiftieth of the square of the graph order in induced edges. Graphs are finite, simple and undirected. A Vega graph has index at least two and may omit the indicated apex, the first red border vertex, both, or neither. In a blow-up every retained part is nonempty.",
+        "evidence": {
+          "audit_sha256": "6387b5a9f2df6395e3cfe8bafe39a6475ac2ffa2d4fab3f177871988b1d269a1",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a1e01a2dd116dfd49f55484ab3829e3ea6950d16d804ebda9da2fedd2727c67f"
+        },
+        "nonvacuity": "The full index-two Vega base has a regular blow-up on thirty-five vertices of degree twelve.",
+        "preparer": "site-publication-16bfbc273f7030de2fc14cca77438ef4aa1541b4",
+        "reviewer": "site-review-lw64AzzOstpMFSe12Sz2Fu-Dqm0tn4f4Jk6NY2kA7ws",
+        "source_sha256": "bac09089362310abd4729695aa6638ae440bbaef574b52bf11fbbee710c720d5",
+        "target_digest": "c3270c7bc34fdaf56c539cbae9f2c086a98278c80780f930b40f2371204e74a2"
+      },
       "source": {
         "authors": [
           "César Bispo",
@@ -36,7 +60,7 @@
         "revision": "16bfbc273f7030de2fc14cca77438ef4aa1541b4",
         "sha256": "bac09089362310abd4729695aa6638ae440bbaef574b52bf11fbbee710c720d5"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "c3270c7bc34fdaf56c539cbae9f2c086a98278c80780f930b40f2371204e74a2"
     }
   }

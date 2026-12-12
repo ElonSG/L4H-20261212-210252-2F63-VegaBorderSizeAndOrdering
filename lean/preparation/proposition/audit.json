@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "When red zero is removed the unconditional blue comparisons still apply. When y is deleted the weaker total bound still applies.",
+      "clause": "source-claim",
+      "conclusion": "The conclusion includes both total upper bounds and the separate componentwise cycle and border comparisons.",
+      "definitions": "The total border adds the three color sizes. A color slack adds the slacks of its two cycle classes.",
+      "dependencies": "The proof uses the two outside sides, equation four point one and the missed-neighbor identity.",
+      "hypotheses": "The minimum degree exceeds one third. The stronger total bound also asks that the second center be retained.",
+      "nonvacuity": "No equality of blue and green class sizes is assumed. The estimates follow from the neighborhood equations.",
+      "quantifiers": "All eligible blow-ups are quantified. The red conclusions apply separately when red zero remains.",
+      "scope_and_credit": "Both numbered parts of Proposition four point two are represented with their respective conditions.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a1e01a2dd116dfd49f55484ab3829e3ea6950d16d804ebda9da2fedd2727c67f",
+  "repository": "lean4human/L4H-20261212-210252-2F63-VegaBorderSizeAndOrdering",
+  "reviewer_operation": "site-review-lw64AzzOstpMFSe12Sz2Fu-Dqm0tn4f4Jk6NY2kA7ws",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed edition location, frozen manuscript and exact Lean target were independently compared. Both byte digests and the actual clause strings match. The conclusion includes both total upper bounds and the separate componentwise cycle and border comparisons. Both numbered parts of Proposition four point two are represented with their respective conditions. The source location is Section 4, pages 4 and 5, Proposition 4.2. The minimum degree exceeds one third. The stronger total bound also asks that the second center be retained.",
+  "source_digest": "bac09089362310abd4729695aa6638ae440bbaef574b52bf11fbbee710c720d5",
+  "target_id": "proposition"
+}
